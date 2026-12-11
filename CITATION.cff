@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use these data or scripts, please cite this record and acknowledge the surveys listed in ACKNOWLEDGEMENTS.md."
+title: "J0250-5601: data for a candidate quadruply imaged quasar in Euclid DR1"
+type: dataset
+authors:
+  - family-names: Dey
+    given-names: Robin
+    affiliation: "OpenKalki, P73 CIT Road, Entally, Kolkata 700014, West Bengal, India"
+    orcid: "https://orcid.org/0009-0008-5169-2461"
+    email: openkalki@proton.me
+version: "1"
+date-released: "2026-12-12"
+repository-code: "https://github.com/openkalki-org/j0250-5601"
+license:
+  - CC-BY-4.0
+  - CC-BY-NC-3.0-IGO
+  - Apache-2.0
+keywords:
+  - gravitational lensing
+  - strong lensing
+  - quasars
+  - Euclid
+  - lens candidate
+abstract: >-
+  Images, photometry, lens models, test results and a spectroscopic recipe for J0250-5601, a candidate
+  quadruply imaged quasar found in public Euclid DR1 imaging. The case is open: under a decision rule fixed in
+  advance, the evidence leaves the lens and non-lens readings at roughly even odds.

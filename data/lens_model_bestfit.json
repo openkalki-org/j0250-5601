@@ -1,0 +1,105 @@
+{
+ "model": "SIE + external shear + SIS at G5 (lenstronomy)",
+ "data": {
+  "positions": "dE,dN of NW,E,SE,SW (sigma 0.010\")",
+  "fluxes": "I_E (sigma 0.3 mag)",
+  "table": "photometry_positions.csv"
+ },
+ "chi2_total": 0.228,
+ "chi2_positions": 0.062,
+ "chi2_fluxes": 0.166,
+ "n_data": 12,
+ "n_free": 11,
+ "theta_E_arcsec": 1.43,
+ "axis_ratio_q": 0.459,
+ "PA_deg_east_of_north": 129.7,
+ "mass_centre_dE": -0.0467,
+ "mass_centre_dN": 0.0729,
+ "mass_light_offset_arcsec": 0.0866,
+ "shear_gamma": 0.2713,
+ "shear_PA_deg": 127.0,
+ "theta_E_G5_arcsec": 0.1102,
+ "source_dE": 0.0835,
+ "source_dN": 0.0718,
+ "images": [
+  {
+   "name": "NW",
+   "model_dE": -0.8534,
+   "model_dN": 1.4465,
+   "magnification": 65.745,
+   "dmag_obs_minus_model": 0.083,
+   "fermat_potential_arcsec2": -1.21252
+  },
+  {
+   "name": "E",
+   "model_dE": 1.4288,
+   "model_dN": 0.0371,
+   "magnification": -10.889,
+   "dmag_obs_minus_model": -0.087,
+   "fermat_potential_arcsec2": -1.19671
+  },
+  {
+   "name": "SE",
+   "model_dE": 1.3949,
+   "model_dN": -0.9592,
+   "magnification": 17.831,
+   "dmag_obs_minus_model": 0.017,
+   "fermat_potential_arcsec2": -1.22693
+  },
+  {
+   "name": "SW",
+   "model_dE": -0.7043,
+   "model_dN": -0.9687,
+   "magnification": -9.157,
+   "dmag_obs_minus_model": -0.013,
+   "fermat_potential_arcsec2": -1.14991
+  }
+ ],
+ "extra_predicted_images": [
+  {
+   "dE": -1.551,
+   "dN": 0.704,
+   "predicted_I_E": 23.79,
+   "dist_from_mass_centre": 1.631
+  },
+  {
+   "dE": -1.151,
+   "dN": 1.299,
+   "predicted_I_E": 22.56,
+   "dist_from_mass_centre": 1.65
+  },
+  {
+   "dE": 1.276,
+   "dN": 0.48,
+   "predicted_I_E": 23.66,
+   "dist_from_mass_centre": 1.384
+  },
+  {
+   "dE": 0.698,
+   "dN": 1.113,
+   "predicted_I_E": 23.64,
+   "dist_from_mass_centre": 1.279
+  }
+ ],
+ "einstein_mass_Msun_by_zs": {
+  "1.9": 1380003087078.88,
+  "2.0": 1296012715778.7703,
+  "2.9": 955035179653.9523
+ },
+ "cosmology": "flat LCDM, H0=70, Om=0.3; z_lens=1.08 (photometric)",
+ "raw": {
+  "theta_E": 1.430023296666022,
+  "e1": 0.06838564039830253,
+  "e2": -0.3644216129949843,
+  "center_x": -0.0467231258682601,
+  "center_y": 0.0729044463023198,
+  "gamma1": 0.07518432036373053,
+  "gamma2": -0.26065505407375383,
+  "theta_E_G5": 0.11022185257969246,
+  "beta_x": 0.08353712171289832,
+  "beta_y": 0.07181615354003267
+ },
+ "n_starts": 400,
+ "seed": 1,
+ "caveat": "Lowest chi-squared solution without the plausibility limits. It is not physically acceptable: it needs a large shear and a very flattened mass, and it predicts four further images (I_E 22.6-23.8) that are not seen. See data/lens_model.md for the solution within the limits."
+}
