@@ -9,7 +9,7 @@
 # Variants (for the systematic error): fit box 6" or 8"; Sersic index of L free or fixed at 4; G5 index 1 or 4.
 # Errors: formal (Jacobian, scaled by sqrt(reduced chi2) if > 1), times an empirical inflation measured from
 # point-source fits at random empty positions on the residual image.
-# Run:  python3 forced_photometry.py  (about 5-10 min; numpy, scipy, astropy)  ->  forced_photometry_results.json
+# Run:  python3 forced_photometry.py  (about 7-9 min on one core; numpy, scipy, astropy)  ->  forced_photometry_results.json
 import numpy as np, json, sys, os
 from scipy.optimize import least_squares
 from scipy.ndimage import shift as ndshift

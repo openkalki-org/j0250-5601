@@ -1,26 +1,27 @@
 # Lens models of J0250-5601
 
 Coordinates are offsets in arcsec from the light centre of the galaxy L (x = East, y = North). Position angles
-are measured East of North. Data: the four image positions in `photometry_positions.csv` (uncertainty
+are measured East of North. The data are the four image positions in `photometry_positions.csv` (uncertainty
 0.010 arcsec each) and the VIS magnitudes (uncertainty 0.3 mag, which allows for microlensing and
-variability). Cosmology: flat Lambda-CDM, H0 = 70 km/s/Mpc, Omega_m = 0.3; lens redshift 1.08 (photometric).
+variability). The cosmology is flat Lambda-CDM with H0 = 70 km/s/Mpc and Omega_m = 0.3, and the lens redshift
+is 1.08 (photometric).
 
 Only one family of simple models reproduces the four positions: a singular isothermal ellipsoid (SIE) for L,
 an external shear, and a singular isothermal sphere (SIS) at the neighbour G5. Smooth models without G5 fail.
-Two solutions of this family are given. Neither is fully satisfactory, and that strain is part of why the
-system remains a candidate.
+Two solutions of this family are given below, and neither is fully satisfactory. That strain is part of why
+the system remains a candidate.
 
 ## A. Solution within the pre-set plausibility limits (at their edges)
 
-Plausibility limits were set before the lens modelling: mass centre within 0.05 arcsec of the light,
-axis ratio of at least 0.5, small shear, flux mismatches of at most 0.3 mag (one image up to 0.75 mag), and no
-unseen predicted image brighter than I_E = 25.5.
+Plausibility limits were set before the lens modelling. They require a mass centre within 0.05 arcsec of the
+light, an axis ratio of at least 0.5, a small shear, flux mismatches of at most 0.3 mag (one image up to
+0.75 mag), and no unseen predicted image brighter than I_E = 25.5.
 
 | Parameter | Value |
 |---|---|
-| Einstein radius of L, theta_E | 1.38 arcsec (1.38-1.40 across two independent codes) |
+| Einstein radius of L, theta_E | 1.38 arcsec (1.38-1.40 across two separate codes) |
 | Axis ratio q | 0.67 |
-| Mass centre offset from the light of L | 0.050 arcsec (0.049 in an independent re-implementation) |
+| Mass centre offset from the light of L | 0.050 arcsec (0.049 in a separate re-implementation) |
 | External shear | 0.03 |
 | Einstein radius of G5 (SIS) | 0.32 arcsec |
 | Image positions | reproduced to better than 0.01 arcsec |
@@ -50,17 +51,18 @@ plausibility limits.
 | theta_E of G5 | 0.110 arcsec |
 | Mass inside theta_E (source redshift 1.9 / 2.0 / 2.9) | 1.38 / 1.30 / 0.96 x 10^12 solar masses |
 
-This solution fits the data almost exactly but is not physically acceptable (the JSON file says so in its
-`caveat` key): it needs a very large shear and a
-very flattened mass, and it predicts four further images with I_E = 22.6-23.8, which are not seen. A wider
+This solution fits the data almost exactly but is not physically acceptable, as the `caveat` key in the JSON
+file says. It needs a very large shear and a very flattened mass, and it predicts four further images with I_E = 22.6-23.8, which are not seen. A wider
 search of the same family, and of two-plane models with G5 at a different redshift or as a truncated subhalo of
 L, found the same picture: every acceptable model needs an Einstein radius of about 1.4 arcsec, which is 6 to
 10 times the stellar mass of L inside it for source redshifts 1.9-2.9 (6.7-9.5 for the best-fitting of these models).
 
 ## Reproducing B
 
-    cd scripts
-    python3 lens_fit.py            # writes scripts/lens_fit_result.json
+```bash
+cd scripts
+python3 lens_fit.py            # writes scripts/lens_fit_result.json
+```
 
-The search uses random starts plus starts seeded around the solution family above; results can differ slightly
+The search uses random starts plus starts seeded around the solution family above. Results can differ slightly
 between platforms, but the best chi-squared should be about 0.2-0.3 with the parameters listed.

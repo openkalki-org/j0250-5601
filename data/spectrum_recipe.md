@@ -44,4 +44,4 @@ and about 1.9 h on 15 February. The next season opens in July.
 
 ## Contact
 
-Follow-up collaboration is welcome: openkalki@proton.me
+Follow-up collaboration is welcome, and enquiries can go to openkalki@proton.me.

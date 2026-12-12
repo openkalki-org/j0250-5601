@@ -15,7 +15,7 @@ any extra predicted images).
 Note: the default search returns the lowest chi^2 solution, which predicts bright extra images that are not seen
 (see ../data/lens_model.md); it is not a physically acceptable model, and the output says so in its 'caveat' key.
 
-Run:  python3 lens_fit.py [--starts 400] [--seed 1]   (lenstronomy >= 1.14, numpy, scipy, astropy; ~5-10 min)
+Run:  python3 lens_fit.py [--starts 400] [--seed 1]   (lenstronomy >= 1.14, numpy, scipy, astropy; about 1 min)
 Writes lens_fit_result.json next to this script.
 """
 import os, csv, json, argparse
