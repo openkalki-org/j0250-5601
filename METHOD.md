@@ -1,6 +1,6 @@
 # METHOD: how the J0250-5601 tests were run
 
-This file describes the *process* that produced the results in this record, so that others can reuse it or audit it. Robin Dey directed the work and made every go/stop and publication decision. AI agents (see README, "How this work was done") did the planning, coding, analysis and checking described below.
+This file describes the *process* that produced the results in this record, so that others can reuse it or audit it. Robin Dey directed the work and made the decisions to start, stop and publish. AI agents (see README, "How this work was done") did the planning, coding, analysis and checking described below.
 
 ## 1. The question and the two readings
 - **L (lens).** One background quasar, lensed into four images by the red galaxy L at z ≈ 1.08.
@@ -27,7 +27,7 @@ draft pre-registration  ->  critic review  ->  fixes  ->  FREEZE (SHA-256)  ->  
 ## 3. How the likelihood ratios combine
 - The tests are grouped into **independence groups**, so that two tests measuring the same thing (for example compactness and colour rarity) give one factor between them. Each group has a fixed LR rule and a cap, and most caps are between 2 and 5.
 - **Posterior odds = prior odds × product of the group LRs**, and P(lens) = odds / (1 + odds).
-- The prior odds are set from forecasts of lensed-quasar numbers versus impostor rates (test T10). Results are quoted at even prior odds, and also for prior odds of 0.25 and 4.
+- The prior odds are uncertain (test T10): there is no Euclid-specific forecast, and the impostor rate is not measured. Results are quoted at even prior odds as the reference case, and also for prior odds of 0.25 and 4.
 - Evidence that both readings predict gets LR = 1. For example, "there is an AGN here" is true under both L and G, so radio, X-ray and mid-infrared detections of an AGN do not move the odds.
 
 ## 4. Stop rules (fixed before the final batch)
@@ -48,6 +48,6 @@ draft pre-registration  ->  critic review  ->  fixes  ->  FREEZE (SHA-256)  ->  
 All the agents use the same model family, so the critic is a *separate* checker but not an independent one in the sense of model diversity. A human reader should treat its agreement as a consistency check rather than as outside review.
 
 ## 6. What to reuse
-To apply the method to another candidate, keep two rules. Fix the LR rules before the data, and log deviations before the step they change. The pre-registrations and per-test code will be released in a later version of this record (see `REPRODUCE.md`).
+To apply the method to another candidate, keep two rules. Fix the LR rules before the data, and log deviations before the step they change. The test-rule records and deviation logs, and the per-test code, are available from the author on request and will be added to a later version of this record (see `REPRODUCE.md`).
 
 The analysis scripts are ordinary Python programs. The agent workflow that ran them has only been tested on Taurus, and although it should also work on other orchestration systems with similar features, we have not tried this.

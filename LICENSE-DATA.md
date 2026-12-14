@@ -12,9 +12,11 @@ The Euclid licence follows the ESA terms for Euclid DR1 data, which are free for
 to ESA/Euclid/Euclid Consortium/NASA. The measurements in the tables are derived from Euclid and other
 public survey data; please also cite and acknowledge those surveys as listed in `ACKNOWLEDGEMENTS.md`.
 
-On Zenodo the record-level licence is CC BY 4.0, because Zenodo's licence list has no CC BY-NC 3.0 IGO
-entry. That record licence covers the text and tables only. The Euclid-derived images listed above remain under
-CC BY-NC 3.0 IGO: non-commercial use only, with credit to ESA/Euclid/Euclid Consortium/NASA and the Euclid DR1
-data citation (doi:10.57780/esa-d079c51).
+On Zenodo the record-level licence is CC BY-NC 4.0 (https://creativecommons.org/licenses/by-nc/4.0/), because
+the Euclid-derived images may only be used non-commercially and Zenodo's licence list has no CC BY-NC 3.0 IGO
+entry. The record-level licence does not replace the per-file licences above: each file keeps the licence listed
+in the table. The text and tables remain under CC BY 4.0 and the scripts under Apache-2.0. The Euclid-derived
+images remain under CC BY-NC 3.0 IGO: non-commercial use only, with credit to ESA/Euclid/Euclid Consortium/NASA
+and the Euclid DR1 data citation (doi:10.57780/esa-d079c51).
 
 Suggested citation for this record: see `CITATION.cff`.

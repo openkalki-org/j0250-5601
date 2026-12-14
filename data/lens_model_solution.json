@@ -1,0 +1,115 @@
+{
+ "description": "Limit-constrained lens solution of J0250-5601 (solution A in lens_model.md), from an independent re-implementation of the modelling with the pre-set plausibility limits imposed during the search. This is the solution used in the accompanying paper (Table 1 and the lens-model figure). It is a marginal fit: it meets four of the limits only at their edges, and its predicted fifth image is disfavoured by the data at about 3 sigma.",
+ "model": "SIE (L) + external shear + SIS fixed at G5 (dE +1.884, dN -0.071 arcsec); lenstronomy profiles; lens redshift 1.08; flat LCDM H0 = 70, Om = 0.3",
+ "coordinates": "arcsec offsets from the light centre of L; x = East, y = North; position angles East of North",
+ "data_used": {
+  "positions": "photometry_positions.csv offsets, sigma 0.010 arcsec",
+  "I_E_magnitudes_used": {
+   "NW": 22.72,
+   "E": 24.44,
+   "SE": 24.04,
+   "SW": 24.75
+  },
+  "flux_sigma_mag": 0.3,
+  "note": "the I_E values used by the modelling come from an earlier scene fit and differ from photometry_positions.csv by at most 0.07 mag"
+ },
+ "parameters": {
+  "theta_E_arcsec": 1.385211418019875,
+  "e1": -0.12310487521606601,
+  "e2": 0.20282306944226536,
+  "axis_ratio_q": 0.6164759398066142,
+  "PA_deg": 29.37202549502939,
+  "mass_centre_dE": -0.03418736141889893,
+  "mass_centre_dN": 0.03510268780322373,
+  "mass_light_offset_arcsec": 0.04899973848702675,
+  "shear_gamma1": 0.0011488716448334684,
+  "shear_gamma2": -0.009808517126429642,
+  "shear_gamma": 0.009875571592356868,
+  "shear_PA_deg": 131.65969279788177,
+  "theta_E_G5_arcsec": 0.31526270323059474,
+  "source_dE": 0.3091933289180956,
+  "source_dN": 0.13985139543680797
+ },
+ "fit": {
+  "chi2_positions": 6.583528322278179,
+  "chi2_positions_99pc_limit": 6.63,
+  "chi2_fluxes": 7.571043485847624,
+  "chi2_total": 14.154571808125802,
+  "dof": 1,
+  "rms_position_arcsec": 0.012829193585606012
+ },
+ "images": [
+  {
+   "name": "NW",
+   "position_residual_arcsec": 0.011290781338273426,
+   "magnification": 5.17534747097073,
+   "parity": "minimum",
+   "dmag_I_E_obs_minus_model": -0.708592760870765,
+   "dmag_H_E_obs_minus_model": -0.5185927608707637
+  },
+  {
+   "name": "E",
+   "position_residual_arcsec": 0.021424140352373562,
+   "magnification": -2.340116014075176,
+   "parity": "saddle",
+   "dmag_I_E_obs_minus_model": 0.1496519269628891,
+   "dmag_H_E_obs_minus_model": 0.1596519269628871
+  },
+  {
+   "name": "SE",
+   "position_residual_arcsec": 0.0023884961165236665,
+   "magnification": 3.8777405561691873,
+   "parity": "minimum",
+   "dmag_I_E_obs_minus_model": 0.29800532751899667,
+   "dmag_H_E_obs_minus_model": 0.08800532751899937
+  },
+  {
+   "name": "SW",
+   "position_residual_arcsec": 0.008134641077654525,
+   "magnification": -1.9487261831401101,
+   "parity": "saddle",
+   "dmag_I_E_obs_minus_model": 0.26093550638888274,
+   "dmag_H_E_obs_minus_model": 0.2709355063888843
+  }
+ ],
+ "extra_predicted_images": [
+  {
+   "dE": 2.04495038361829,
+   "dN": -0.0432548150734582,
+   "predicted_I_E": 25.6150729852065,
+   "magnification": -0.6907921977918668,
+   "dist_from_G5_arcsec": 0.16332428255921644
+  }
+ ],
+ "first_image": "NW",
+ "time_delays_days_after_NW": {
+  "1.38": {
+   "NW": 0.0,
+   "E": 118.4614587072419,
+   "SE": 55.8715536597885,
+   "SW": 342.9505307643784
+  },
+  "1.5": {
+   "NW": 0.0,
+   "E": 92.16108694212413,
+   "SE": 43.46715945104715,
+   "SW": 266.80993149623686
+  },
+  "2.0": {
+   "NW": 0.0,
+   "E": 56.44459193102605,
+   "SE": 26.621713773362437,
+   "SW": 163.40928917111793
+  },
+  "2.5": {
+   "NW": 0.0,
+   "E": 45.87715810964095,
+   "SE": 21.637654381886385,
+   "SW": 132.81615721570404
+  }
+ },
+ "sigma_SIS_kms": {
+  "1.38": 556.5263827790976,
+  "2.0": 384.15667886447653
+ }
+}

@@ -35,17 +35,19 @@ neighbouring galaxy G5.
 Magnitudes are not corrected for Galactic extinction. NW varies by up to 0.8 mag over years, so its magnitude
 refers to the Euclid epoch. G5 is extended and its magnitudes depend strongly on the model (systematic errors
 0.33-0.43 mag). L is a red galaxy with a Euclid photometric redshift of 1.08 (70% interval 1.05-1.12) and
-I_E of about 22.5. Its model magnitudes depend on the profile and are given only in
-`forced_photometry_variants.json`.
+I_E of 21.9-22.3 depending on the profile fitted (22.07 in the fiducial scene fit, 21.9-22.3 across the
+variants), and 22.46 in the DR1 MER catalogue. The table gives its fiducial scene-fit magnitudes, with the spread
+between profiles (0.20 mag) as the systematic error; all variants are in `forced_photometry_variants.json`.
 
 ## `forced_photometry_variants.json`
 
 This is the full output of `scripts/forced_photometry.py`, giving fluxes, errors and magnitudes for every
 component, band and variant, and the fitted shapes of L and G5.
 
-## `lens_model.md`, `lens_model_bestfit.json`
+## `lens_model.md`, `lens_model_solution.json`, `lens_model_bestfit.json`
 
-`lens_model.md` describes the lens models, and the JSON file is the output of `scripts/lens_fit.py`.
+`lens_model.md` describes the lens models. `lens_model_solution.json` is the limit-constrained solution used in the
+accompanying paper (solution A), and `lens_model_bestfit.json` is the output of `scripts/lens_fit.py` (solution B).
 
 ## `tests.csv`
 

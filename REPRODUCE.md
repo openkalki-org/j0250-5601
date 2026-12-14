@@ -12,10 +12,10 @@ python3 lens_fit.py            # lens-model fit to the image positions: about 1 
 
 These scripts were run on 11 Dec 2026 in a fresh Python 3.10 virtual environment, with an empty environment, outside the agent platform, using numpy 2.2.6, scipy 1.15.3, astropy 6.1.7 and lenstronomy 1.14.3. Every magnitude in `forced_photometry_results.json` was identical to `data/forced_photometry_variants.json`.
 
-`lens_fit.py` writes `lens_fit_result.json`. Compare it with `data/lens_model_bestfit.json` and `data/lens_model.md`.
+`lens_fit.py` writes `lens_fit_result.json`. Compare it with `data/lens_model_bestfit.json` and `data/lens_model.md`. The limit-constrained solution used in the accompanying paper is given separately in `data/lens_model_solution.json` (solution A in `data/lens_model.md`).
 
 ## 2. The tests (T1 to T21)
-For each test, `data/tests.csv` gives the rule fixed in advance, the outcome and the likelihood ratio. `METHOD.md` describes how the tests were run. The per-test code, the pre-registrations, with their SHA-256 hashes, and the deviation logs are being prepared for a later version of this record. Where a published pre-registration had to be redacted, that version will give the hash of the original, list every redaction, and offer the original for checking on request (openkalki@proton.me).
+For each test, `data/tests.csv` gives the rule fixed in advance, the outcome and the likelihood ratio. `METHOD.md` describes how the tests were run. This version contains the lens solution used in the accompanying paper (`data/lens_model_solution.json`). The test-rule records (pre-registrations) and the deviation logs are not included; they and the per-test code are available from the author on request (openkalki@proton.me) and will be added to a later version of this record.
 
 ## 3. Public data sources (nothing large is bundled)
 | Source | Used by | Access |

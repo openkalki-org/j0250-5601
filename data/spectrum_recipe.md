@@ -17,11 +17,11 @@ varies by up to 0.8 mag on timescales of years.
 ## Set-up
 
 - A single slit through NW and SE at position angle about 137 deg (East of North) covers both. NW and SE are
-  3.29 arcsec apart, and the slit passes about 0.4 arcsec from the centre of the lens galaxy L, so L's light
+  3.29 arcsec apart, and the slit passes about 0.36 arcsec from the centre of the lens galaxy L, so L's light
   will also fall in the slit and must be modelled.
 - A spectrograph covering about 0.5-1.6 micron in one set-up (for example VLT/X-shooter) tests both readings
   at once. An optical integral-field unit (for example VLT/MUSE) also works for the lens test (both images and
-  L in one pointing), but it does not reach the near-infrared line that would rule the lens out.
+  L in one pointing), but it does not reach the near-infrared H-alpha line that would favour the group.
 
 ## What each reading predicts
 
@@ -32,10 +32,12 @@ varies by up to 0.8 mag on timescales of years.
 |  | H-beta and [O III] | 1.41-1.60 micron |
 | Lens, source redshift above 2.9 | Ly-alpha, C IV 1549 A, C III] 1909 A | above about 4740, 6040 and 7445 A |
 | Lens (either case) | absorption from L at z about 1.1 imprinted on both spectra (for example Mg II, Ca H and K) | about 5700-6000 A and 8000-8400 A |
-| Group (not a lens) | H-alpha at the lens redshift (z = 1.03-1.13) in E, SE or SW, or broad H-alpha at that redshift in NW | 1.332-1.398 micron |
+| Group (not a lens) | emission lines at the lens redshift (z = 1.03-1.13) in E, SE or SW, or broad H-alpha at that redshift in NW: [O II], H-beta, [O III], H-alpha | near 7750 A, 1.01, 1.04 and 1.332-1.398 micron (strong telluric water absorption at H-alpha) |
 
 A matching broad-line redshift in NW and SE that is not the lens redshift would support the lens reading
-strongly. H-alpha at the lens redshift in a counter-image would rule it out.
+strongly. A line at the lens redshift in a counter-image would instead favour the group, although such a line
+could also come from L or from a companion along the slit. Different source redshifts in NW and SE would mean the
+configuration is not a single-source quad.
 
 ## When
 
